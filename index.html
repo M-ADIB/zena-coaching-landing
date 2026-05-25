@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zena - Get a 6-Figure Coaching Business Without Burning Out | Binaa Labs</title>
+  <meta name="description" content="Scale your coaching practice to 6 figures on autopilot. Automate client check-ins, track progress, and collect recurring payments under your own premium brand.">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="./style.css">
+  <script>
+    (function() {
+      try {
+        var stored = localStorage.getItem('theme');
+        var isDark = false;
+        if (stored === 'dark') isDark = true;
+        else if (stored === 'light') isDark = false;
+        else isDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (isDark) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- 0. Header (Distraction-Free, Center/Left Brand + Dark Mode toggle) -->
+  <header class="header-nav compact-header" id="header-nav">
+    <div class="container header-container">
+      <a href="#" class="logo-group" id="nav-logo-link">
+        <span class="logo-main">Zena</span>
+        <div class="logo-tagline">
+          <span class="logo-powered-text">Powered by</span>
+          <span class="logo-agency-text">Binaa Labs</span>
+        </div>
+      </a>
+      
+      <div class="header-actions">
+        <!-- Theme Toggle Button -->
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Theme">
+          <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+          <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 1. Hero Section (Identity Headline + Pain-aware hook) -->
+  <section class="hero-sec" id="hero">
+    <div class="container hero-content">
+      <div class="badge-pill" id="hero-badge">
+        <span class="dot"></span>
+        <span>Replaces WhatsApp chaos, clunky spreadsheets, and chasing clients</span>
+      </div>
+      
+      <h1 class="hero-title">
+        Get a <br>
+        <span class="gradient-underline text-accent">6-figure coaching business</span> <br>
+        without burning out
+      </h1>
+      
+      <p class="hero-subtitle">
+        Stop trading 14 hours a day for scattered WhatsApp check-ins and manual billing. Zena automates your client management, daily compliance, and subscription invoices under your own premium brand.
+      </p>
+
+      <div class="hero-ctas">
+        <a href="#cta-section" class="btn btn-primary" id="hero-primary-cta">
+          Your first 5 clients, 3 on the app
+        </a>
+      </div>
+
+      <div class="hero-mockup-wrapper">
+        <div class="browser-frame glass-card">
+          <div class="browser-bar">
+            <div class="browser-dots">
+              <span class="browser-dot red"></span>
+              <span class="browser-dot yellow"></span>
+              <span class="browser-dot green"></span>
+            </div>
+            <div class="browser-address">zena.fit/dashboard</div>
+          </div>
+          <div class="browser-content">
+            <img src="./images/zena_coach_dashboard.png" alt="Zena Coach Dashboard UI Mockup" class="browser-img" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Broken System (Enemy framing: Old vs New way) -->
+  <section class="broken-system-sec" id="broken-system">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge-pill error-badge">The Status Quo is Broken</span>
+        <h2>Why 90% of coaches burn out at 15 clients</h2>
+        <p class="section-desc">Traditional coaching tools make you a full-time admin. To scale to a 6-figure business, you must kill the old manual processes.</p>
+      </div>
+      
+      <div class="comparison-grid">
+        <!-- The Old Way (The Burnout Loop) -->
+        <div class="comparison-card error-card">
+          <div class="card-header-bar">
+            <span class="dot-indicator red"></span>
+            <h3>The Old Way (The Burnout Loop)</h3>
+          </div>
+          <ul class="comparison-list">
+            <li>
+              <span class="status-icon red">✕</span>
+              <div class="list-content">
+                <strong>Late-night WhatsApp Chase</strong>
+                <p>Chasing clients for check-ins inside cluttered DMs at 11 PM every Sunday night.</p>
+              </div>
+            </li>
+            <li>
+              <span class="status-icon red">✕</span>
+              <div class="list-content">
+                <strong>Dead Spreadsheets</strong>
+                <p>Clunky Excel sheets that clients forget to update and struggle to navigate on mobile.</p>
+              </div>
+            </li>
+            <li>
+              <span class="status-icon red">✕</span>
+              <div class="list-content">
+                <strong>Manual Habit Reminders</strong>
+                <p>Scattered PDFs, paper worksheets, and manual daily text messages to keep clients accountable.</p>
+              </div>
+            </li>
+            <li>
+              <span class="status-icon red">✕</span>
+              <div class="list-content">
+                <strong>Chasing Unpaid Invoices</strong>
+                <p>Manually sending Stripe links, tracking invoices, and losing revenue to client churn.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        
+        <!-- The New Way (The Zena System) -->
+        <div class="comparison-card success-card">
+          <div class="card-header-bar">
+            <span class="dot-indicator green"></span>
+            <h3>The Zena Way (The 6-Figure System)</h3>
+          </div>
+          <ul class="comparison-list">
+            <li>
+              <span class="status-icon green">✓</span>
+              <div class="list-content">
+                <strong>Automated Client Portals</strong>
+                <p>Forms and check-ins are sent, tracked, and stored automatically under your own brand.</p>
+              </div>
+            </li>
+            <li>
+              <span class="status-icon green">✓</span>
+              <div class="list-content">
+                <strong>Interactive Progress Charts</strong>
+                <p>Clients enter nutrition and weight data directly in their web app, generating beautiful charts.</p>
+              </div>
+            </li>
+            <li>
+              <span class="status-icon green">✓</span>
+              <div class="list-content">
+                <strong>Intelligent Habit Nudges</strong>
+                <p>Dynamic push alerts and notifications handle client accountability on autopilot.</p>
+              </div>
+            </li>
+            <li>
+              <span class="status-icon green">✓</span>
+              <div class="list-content">
+                <strong>Set-and-Forget Billing</strong>
+                <p>Secure recurring billing processes automatically, keeping client relationships clean.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Grand Slam Offer Stack (Value Stack with dollar values) -->
+  <section class="offer-stack-sec" id="offer-stack">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge-pill success-badge">Grand Slam Offer Stack</span>
+        <h2>Everything you need to deliver an elite client experience</h2>
+        <p class="section-desc">We piled the core deliverables into a single stack that increases client compliance while cutting your weekly workload in half.</p>
+      </div>
+      
+      <div class="offer-grid">
+        <div class="offer-items">
+          <div class="offer-item-card">
+            <div class="offer-info">
+              <span class="offer-value-tag">$200/mo value</span>
+              <h3>Premium White-Labeled Client Portal</h3>
+              <p>A custom coaching web application aligned to your fonts, logo, and brand theme. No generic dashboards.</p>
+            </div>
+            <div class="offer-card-visual">
+              <img src="./images/zena_brand_settings.png" alt="White-label Brand Settings Customization" class="visual-img" loading="lazy">
+            </div>
+          </div>
+          
+          <div class="offer-item-card">
+            <div class="offer-info">
+              <span class="offer-value-tag">$150/mo value</span>
+              <h3>Automated Check-in System</h3>
+              <p>Schedule your weekly check-in forms. Track who filled them out and who didn't from a single control deck.</p>
+            </div>
+            <div class="offer-card-visual visual-left-align">
+              <img src="./images/zena_schedule_chats.png" alt="Automated Scheduling and Chat Interface" class="visual-img" loading="lazy">
+            </div>
+          </div>
+          
+          <div class="offer-item-card">
+            <div class="offer-info">
+              <span class="offer-value-tag">$100/mo value</span>
+              <h3>AI-Powered Progress Tracker</h3>
+              <p>Auto-generated analytics charts tracking workouts, nutrition compliance, and metric logs directly.</p>
+            </div>
+            <div class="offer-card-visual visual-mobile-portal">
+              <img src="./images/zena_client_portal.png" alt="White-labeled Client Mobile Portal showing progress chart" class="visual-img" loading="lazy">
+            </div>
+          </div>
+          
+          <div class="offer-item-card">
+            <div class="offer-info">
+              <span class="offer-value-tag">$50/mo value</span>
+              <h3>Smart Habit Nudges</h3>
+              <p>Behavior-based notifications that remind clients to log metrics and check in without your intervention.</p>
+            </div>
+            <div class="offer-card-visual visual-right-align">
+              <img src="./images/zena_schedule_chats.png" alt="Smart Habit Nudges and AI summaries UI" class="visual-img" loading="lazy">
+            </div>
+          </div>
+        </div>
+        
+        <!-- Value Summary Card -->
+        <div class="value-summary-card">
+          <div class="v-card-top">
+            <span class="summary-badge">The Stack Breakdown</span>
+            <ul class="summary-list">
+              <li><span>Client Portal</span> <span>$200/mo</span></li>
+              <li><span>Automated Check-ins</span> <span>$150/mo</span></li>
+              <li><span>AI Progress Tracker</span> <span>$100/mo</span></li>
+              <li><span>Habit Nudges</span> <span>$50/mo</span></li>
+            </ul>
+            <div class="divider"></div>
+            <div class="total-value-row">
+              <span>Total Value:</span>
+              <span class="old-price">$500/mo</span>
+            </div>
+          </div>
+          <div class="v-card-bottom">
+            <div class="deal-price-row">
+              <span class="deal-label">Yours Today For:</span>
+              <span class="price">$49<span class="period">/mo</span></span>
+            </div>
+            <p class="lock-in-text">Start your free trial today and lock in this special pricing forever. Cancel anytime.</p>
+            <a href="#cta-section" class="btn btn-primary full-width-btn">Your first 5 clients, 3 on the app</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Proof with Numbers (Specific social proof) -->
+  <section class="proof-sec" id="proof">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge-pill">Proven By Numbers</span>
+        <h2>Built for elite coaching scaling</h2>
+        <p class="section-desc">Numbers speak louder than logos. Our platform power-runs operations for top-performing wellness and fitness professionals.</p>
+      </div>
+      
+      <div class="stats-row">
+        <div class="stat-item">
+          <div class="stat-number" id="stat-coaches">1,247+</div>
+          <div class="stat-desc">Active wellness & health coaches</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" id="stat-revenue">$4.2M+</div>
+          <div class="stat-desc">Collective revenue generated last year</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" id="stat-adherence">94.2%</div>
+          <div class="stat-desc">Average client program adherence rate</div>
+        </div>
+      </div>
+      
+      <!-- Detailed Success Story -->
+      <div class="success-story-card">
+        <div class="story-avatar">SJ</div>
+        <div class="story-content">
+          <p class="story-quote">"Before Zena, I was capping out at 15 clients and working 60-hour weeks in WhatsApp DMs and spreadsheets. Once I imported my list to Zena and automated check-ins under my brand, I scaled to 55 active clients within 90 days. I added $6,400/mo in recurring revenue while working less."</p>
+          <div class="story-author">
+            <strong>Sarah Jenkins</strong>
+            <span>Founder, ApexFit Coaching</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. The 3-Step Mechanism (How it works) -->
+  <section class="mechanism-sec" id="mechanism">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge-pill">The 3-Step Mechanism</span>
+        <h2>How to scale in under 10 minutes</h2>
+        <p class="section-desc">Scaling your business shouldn't require a computer science degree. Zena is built to import, program, and collect on autopilot.</p>
+      </div>
+      
+      <div class="steps-container">
+        <!-- Step 1 -->
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <h3>Import Your Clients</h3>
+          <p>Sync your existing list or share your customized sign-up link. Clients set up their portal profiles in less than 2 minutes.</p>
+        </div>
+        
+        <!-- Step 2 -->
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <h3>Deploy Programs</h3>
+          <p>Assign custom nutrition targets, workout metrics, and check-in schedules. The portal updates immediately.</p>
+        </div>
+        
+        <!-- Step 3 -->
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <h3>Collect Revenue</h3>
+          <p>Clients enter payment info. Stripe processes subscriptions automatically and sends payouts straight to you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- 7. Single-Action CTA (Frictionless Close) -->
+  <section class="cta-sec" id="cta-section">
+    <div class="container">
+      <div class="cta-box">
+        <div class="cta-grid">
+          <div class="cta-info">
+            <span class="badge-pill urgency-badge">Cohort Scarcity: Only 15 onboarding slots left</span>
+            <h2>Start scaling your coaching practice today</h2>
+            <p>Get instant access to your white-labeled client portal. Set up your automated check-ins and clean up your operations in 10 minutes.</p>
+            
+            <div class="cta-trust-badges">
+              <span>✓ 14-day free trial</span>
+              <span>✓ No credit card required</span>
+              <span>✓ Instant portal setup</span>
+            </div>
+          </div>
+          
+          <!-- Frictionless form -->
+          <div class="demo-form-wrapper">
+            <form id="demo-form" class="demo-form" novalidate>
+              <div id="form-fields">
+                <div class="form-group">
+                  <label for="form-name">Full Name</label>
+                  <input type="text" id="form-name" placeholder="e.g. Sarah Jenkins" required>
+                  <span class="error-msg">Please enter your full name (min 2 characters)</span>
+                </div>
+                
+                <div class="form-group">
+                  <label for="form-email">Email Address</label>
+                  <input type="email" id="form-email" placeholder="e.g. sarah@coaching.com" required>
+                  <span class="error-msg">Please enter a valid email address</span>
+                </div>
+                
+                <div class="form-group">
+                  <label for="form-phone">Phone Number</label>
+                  <input type="tel" id="form-phone" placeholder="e.g. +971 50 722 3807" required>
+                  <span class="error-msg">Please enter a valid phone number (7 to 20 digits)</span>
+                </div>
+                
+                <div class="form-group">
+                  <label for="form-instagram">Instagram Handle / URL</label>
+                  <input type="text" id="form-instagram" placeholder="e.g. @sarah_coaches or instagram.com/sarah" required>
+                  <span class="error-msg">Please enter a valid Instagram handle (@username) or link</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="form-type">Coaching Specialty</label>
+                  <select id="form-type" required>
+                    <option value="" disabled selected>Select your specialty...</option>
+                    <option value="fitness">Fitness & Strength</option>
+                    <option value="nutrition">Nutrition & Dietetics</option>
+                    <option value="wellness">Holistic Wellness & Lifestyle</option>
+                    <option value="other">Other Professional Coaching</option>
+                  </select>
+                  <span class="error-msg">Please select your coaching specialty</span>
+                </div>
+                
+                <button type="submit" class="btn btn-primary full-width-btn" id="submit-btn">
+                  Your first 5 clients, 3 on the app
+                </button>
+              </div>
+              
+              <!-- Form Success State -->
+              <div id="form-success" class="form-success-container">
+                <div class="success-icon-wrap">✓</div>
+                <h3 class="success-title">Your Portal is Ready!</h3>
+                <p class="success-msg">We have sent access instructions to <strong id="success-email"></strong>.</p>
+                <p class="success-msg" style="margin-top: 10px; font-size: 0.8rem; opacity: 0.8;">Our team will reach out via WhatsApp/Instagram for your white-label asset setup.</p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (Basic, single-row, no links list) -->
+  <footer class="footer-sec-compact">
+    <div class="container footer-compact-container">
+      <span class="footer-copyright">© 2026 Zena Platform by Binaa Labs. All rights reserved.</span>
+      <div class="footer-legal-links">
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Contact Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
